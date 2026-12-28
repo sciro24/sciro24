@@ -52,8 +52,6 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="50" alt="typescript logo" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="50" alt="fastapi logo" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="50" alt="docker logo" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachespark/apachespark-original.svg" height="50" alt="apachespark logo" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/neo4j/neo4j-original.svg" height="50" alt="neo4j logo" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="50" alt="git logo" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="50" alt="github logo" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="50" alt="vscode logo" />
@@ -140,11 +138,15 @@
     alt="stats graph"
   />
   <img 
-    src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=sciro24&theme=react&hide_border=true&layout=compact&hide=jupyter%20notebook,c%23"
+    src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=sciro24&theme=react&hide_border=true&layout=compact&hide=jupyter%20notebook,c%23,shaderlab&langs_count=9"
     height="180"
     alt="top langs"
   />
 </div>
+
+
+
+
 
 
 ###
@@ -163,6 +165,8 @@
  <a href="https://www.instagram.com/diego.scirocco/" target="_blank" style="text-decoration: none; margin: 0 5px;"><img src="https://img.shields.io/badge/Instagram-E1306C?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram badge" /></a>
  <a href="mailto:diego.scirocco@gmail.com" target="_blank" style="text-decoration: none; margin: 0 5px;"><img src="https://img.shields.io/badge/Gmail-D44638?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail badge" /></a>
 </p>
+
+
 
 
 ###
